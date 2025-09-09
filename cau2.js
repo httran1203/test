@@ -6,14 +6,15 @@ function ktsohh(){
         alert("đầu vào không hợp lệ vui lòng nhập số nguyên dương!")
         return false;
     }
-    let sumuoc = 0 ;
-    for(var i=0 ; i < inputSO ; i++ ) {
-        if( n % i === 0){
-            alert
+    var sumuoc = 0 ;
+    var sumuoc1 = inputSO
+    for(var i=0 ; i < sumuoc1 ; i++ ) {
+        if( sumuoc1 % i === 0){
             sumuoc += i ;
         }
     }
-    const isKT = sumuoc === n;
+    const isKT = sumuoc === inputSO;
+    console.log(isKT)
     if(isKT){
         alert("true");
     }
